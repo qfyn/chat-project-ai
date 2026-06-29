@@ -1,0 +1,47 @@
+// ChatHeader组件样式
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-lg;
+  padding-bottom: $spacing-sm;
+  border-bottom: 1px solid $border-color;
+  
+  h1 {
+    margin: 0;
+    font-size: $font-size-xl;
+    color: $text-color;
+    
+    @media (max-width: $breakpoint-sm) {
+      font-size: $font-size-lg;
+    }
+  }
+  
+  .service-selector {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+    
+    label {
+      font-size: $font-size-md;
+      color: $text-light;
+      
+      @media (max-width: $breakpoint-sm) {
+        display: none;
+      }
+    }
+    
+    select {
+      padding: $spacing-sm;
+      border: 1px solid $border-color;
+      border-radius: $border-radius-sm;
+      font-size: $font-size-md;
+      background-color: #f9f9f9;
+      
+      @media (max-width: $breakpoint-sm) {
+        font-size: $font-size-sm;
+        padding: $spacing-xs;
+      }
+    }
+  }
+}

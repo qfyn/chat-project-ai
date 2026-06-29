@@ -1,0 +1,15 @@
+{
+  "name": "chatbot-vue-node",
+  "version": "1.0.0",
+  "description": "Vue 3 + Node.js chatbot with OpenAI API",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "dev:backend": "cd backend && node server.js",
+    "start": "cd backend && node server.js"
+  },
+  "keywords": ["chatbot", "vue3", "node.js", "openai"],
+  "author": "",
+  "license": "MIT"
+}

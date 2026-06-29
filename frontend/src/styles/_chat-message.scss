@@ -1,0 +1,75 @@
+// ChatMessage组件样式
+.message {
+  margin-bottom: $spacing-lg;
+  max-width: 80%;
+  position: relative;
+  
+  &.user-message {
+    align-self: flex-end;
+    background-color: $user-message-bg;
+    padding: $spacing-sm $spacing-md;
+    border-radius: $border-radius-lg $border-radius-lg $border-radius-sm $border-radius-lg;
+    margin-left: auto;
+  }
+  
+  &.bot-message {
+    align-self: flex-start;
+    background-color: $bot-message-bg;
+    padding: $spacing-sm $spacing-md;
+    border-radius: $border-radius-lg $border-radius-lg $border-radius-lg $border-radius-sm;
+    margin-right: auto;
+  }
+  
+  .service-tag {
+    font-size: $font-size-sm;
+    color: $text-light;
+    margin-bottom: $spacing-xs;
+    font-weight: bold;
+  }
+  
+  .message-content {
+    line-height: 1.4;
+    word-wrap: break-word;
+    margin-bottom: $spacing-sm;
+  }
+  
+  .message-video {
+    margin: $spacing-sm 0;
+    border-radius: $border-radius-md;
+    overflow: hidden;
+    box-shadow: $shadow-sm;
+    
+    .video-player {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      border: none;
+      border-radius: $border-radius-md;
+    }
+  }
+  
+  .message-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: $spacing-xs;
+    
+    .play-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: $font-size-lg;
+      padding: $spacing-xs $spacing-sm;
+      border-radius: $border-radius-sm;
+      transition: background-color $transition-speed;
+      
+      &:hover {
+        background-color: rgba(0, 0, 0, 0.05);
+      }
+      
+      &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+    }
+  }
+}
